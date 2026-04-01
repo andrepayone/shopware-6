@@ -11,19 +11,19 @@
 
         <input-field>
             <name>merchantId</name>
-            <label>Merchant ID</label>
+            <label>Merchant-ID</label>
             <required>true</required>
         </input-field>
 
         <input-field>
             <name>accountId</name>
-            <label>Account ID</label>
+            <label>Account-ID</label>
             <required>true</required>
         </input-field>
 
         <input-field>
             <name>portalId</name>
-            <label>Portal ID</label>
+            <label>Portal-ID</label>
             <required>true</required>
         </input-field>
 
@@ -35,7 +35,7 @@
 
         <input-field type="single-select">
             <name>transactionMode</name>
-            <label>Live or Testmode</label>
+            <label>Live- or Test-Mode</label>
             <label lang="de-DE">Live- / Testbetrieb</label>
             <options>
                 <option>
